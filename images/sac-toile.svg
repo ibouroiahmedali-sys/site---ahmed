@@ -1,0 +1,13 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#1F3A2E"/>
+  <g fill="none" stroke="#FAF6F0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- corps du sac -->
+    <path d="M150 210 L350 210 L332 400 Q250 415 168 400 Z"/>
+    <!-- anses -->
+    <path d="M190 210 C190 150 190 110 250 110 C310 110 310 150 310 210"/>
+    <!-- pli central -->
+    <path d="M250 240 L250 380" stroke-width="5" opacity="0.5"/>
+    <!-- couture -->
+    <path d="M168 260 L332 260" stroke-width="4" opacity="0.4" stroke-dasharray="2 14"/>
+  </g>
+</svg>

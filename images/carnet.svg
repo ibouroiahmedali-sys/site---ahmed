@@ -1,0 +1,13 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#6B6B63"/>
+  <g fill="none" stroke="#FAF6F0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- couverture -->
+    <rect x="150" y="130" width="200" height="260" rx="10"/>
+    <!-- reliure -->
+    <path d="M150 130 L150 390" stroke-width="12"/>
+    <!-- spirale -->
+    <path d="M140 155 h20 M140 185 h20 M140 215 h20 M140 245 h20 M140 275 h20 M140 305 h20 M140 335 h20 M140 365 h20" stroke-width="6"/>
+    <!-- lien / fermoir -->
+    <path d="M290 130 L290 200 L310 180 L330 200 L330 130" stroke-width="7"/>
+  </g>
+</svg>

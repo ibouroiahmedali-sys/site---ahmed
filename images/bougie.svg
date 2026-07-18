@@ -1,0 +1,15 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#B08D57"/>
+  <g fill="none" stroke="#FAF6F0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- pot -->
+    <path d="M175 220 L325 220 L312 380 Q250 396 188 380 Z"/>
+    <ellipse cx="250" cy="220" rx="75" ry="16"/>
+    <!-- mèche -->
+    <path d="M250 204 L250 165"/>
+    <!-- flamme -->
+    <path d="M250 165 C235 145 235 120 250 100 C265 120 265 145 250 165Z" fill="#FAF6F0"/>
+    <!-- reflets de cire -->
+    <path d="M205 250 L205 350" stroke-width="5" opacity="0.4"/>
+    <path d="M295 250 L295 350" stroke-width="5" opacity="0.4"/>
+  </g>
+</svg>

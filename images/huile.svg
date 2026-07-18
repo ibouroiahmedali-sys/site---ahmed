@@ -1,0 +1,15 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#14261D"/>
+  <g fill="none" stroke="#FAF6F0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- flacon -->
+    <path d="M220 220 L220 380 Q220 396 236 396 L264 396 Q280 396 280 380 L280 220 Z"/>
+    <!-- goulot -->
+    <rect x="235" y="160" width="30" height="60"/>
+    <!-- compte-gouttes -->
+    <path d="M225 130 L275 130 L268 160 L232 160 Z"/>
+    <path d="M250 100 L250 130" stroke-width="7"/>
+    <!-- gouttes -->
+    <circle cx="180" cy="300" r="8" fill="#FAF6F0" stroke="none"/>
+    <circle cx="320" cy="260" r="6" fill="#FAF6F0" stroke="none" opacity="0.7"/>
+  </g>
+</svg>

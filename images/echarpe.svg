@@ -1,0 +1,10 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#1F3A2E"/>
+  <g fill="none" stroke="#FAF6F0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 160 C 190 130, 230 190, 190 230 S 130 320, 210 340 S 330 300, 310 240"/>
+    <path d="M130 165 C 205 138, 240 195, 202 232 S 148 318, 220 335 S 328 292, 312 246"
+          stroke-width="5" opacity="0.45"/>
+    <!-- franges -->
+    <path d="M300 235 L340 220 M304 246 L346 236 M300 258 L338 254" stroke-width="6"/>
+  </g>
+</svg>

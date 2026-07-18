@@ -1,0 +1,13 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="#93743F"/>
+  <g fill="none" stroke="#FAF6F0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- corps de la tasse -->
+    <path d="M165 205 L180 350 Q250 372 320 350 L335 205 Z"/>
+    <ellipse cx="250" cy="205" rx="85" ry="18"/>
+    <!-- anse -->
+    <path d="M335 235 C 385 235 385 320 335 320"/>
+    <!-- vapeur -->
+    <path d="M225 170 C 215 150 235 140 225 120" stroke-width="6" opacity="0.6"/>
+    <path d="M265 170 C 255 150 275 140 265 120" stroke-width="6" opacity="0.6"/>
+  </g>
+</svg>

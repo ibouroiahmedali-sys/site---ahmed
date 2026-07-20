@@ -312,7 +312,43 @@ présenter ça comme "sécurisé" induirait vos clients en erreur. À la place,
 Ces informations ne sont ni synchronisées entre appareils, ni visibles par
 vous avant qu'un client ne vous envoie réellement une commande sur WhatsApp.
 
-## 10. Pour aller plus loin (idées pour une v2)
+## 10. Catalogue, recherche et fiche produit (mise à jour majeure)
+
+- **9 catégories officielles** (Cuisine, Mode Homme, Mode Femme, Chaussures,
+  Maison, Électronique, Beauté, Accessoires, Enfants), définies dans
+  `categoryIcons` en haut de `js/script.js`. Les catégories sans produit
+  s'affichent quand même ("Bientôt disponible"), prêtes à recevoir vos
+  futurs produits.
+- **Recherche** (nom, catégorie, description, couleurs) + **filtres**
+  (prix maximum, nouveautés, promotions), combinables avec les catégories.
+- **Fiche produit détaillée** (bouton loupe sur chaque carte) : galerie
+  multi-photos (ajoutez `images: ["photo1.jpg", "photo2.jpg"]` à un produit
+  pour l'activer — sinon la seule `image` est utilisée), zoom au survol,
+  couleurs/tailles, disponibilité, et 3 actions : Ajouter au panier, Acheter
+  maintenant (ajoute au panier + va directement au panier), Commander sur
+  WhatsApp (réutilise le formulaire complet quantité/variante/livraison).
+- **3e badge** : "Meilleure vente" (en plus de "Nouveau" et "Promo").
+- **Message WhatsApp produit** : commence maintenant par "Bonjour, je
+  souhaite commander ce produit :" et inclut un lien direct vers la fiche
+  du produit sur votre site.
+- **Images optimisées** : `logo.png`, `fondateur.jpg` et l'arrière-plan du
+  hero ont une version `.webp` (plus légère) servie automatiquement aux
+  navigateurs compatibles, avec repli automatique vers l'original sinon.
+  Pour vos futures photos produits, faites de même si possible (un fichier
+  `.jpg`/`.png` + un `.webp` équivalent).
+
+### ⚠️ Images non utilisées, à savoir
+Vous avez envoyé 3 photos générées par IA (vêtements, baskets, sandales)
+pour remplacer les visuels des produits d'exemple. Je n'ai utilisé qu'une
+partie de la première image (vêtements, générique). **Les deux autres
+(baskets, sandales) affichaient des logos de marques reconnaissables**
+(Nike, Adidas, Jordan, Timberland, Lacoste, et des inscriptions de marques
+de luxe) — les utiliser comme si c'était vos propres produits aurait fait
+croire que vous vendez ces marques précises, un vrai risque de contrefaçon
+pour votre boutique. Utilisez plutôt de vraies photos de vos produits, ou
+des visuels génériques sans logo.
+
+## 11. Pour aller plus loin (idées pour une v2)
 
 - Un vrai serveur + base de données, pour avoir : des comptes clients réels
   et sécurisés, une vraie liste de commandes consultable dans le tableau de

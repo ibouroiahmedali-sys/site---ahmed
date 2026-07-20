@@ -296,12 +296,16 @@ function buildSingleProductMessage(product, options) {
   const info = shipping || getShippingInfo();
   const countryConfig = SHIPPING_CONFIG[info.country];
 
+  // Lien direct vers la fiche produit (ancre sur la page d'accueil).
+  // Utile pour que vous retrouviez immédiatement de quel produit il s'agit.
+  const productLink = `${window.location.origin}${window.location.pathname.replace(/[^/]*$/, "")}index.html#produit-${product.id}`;
+
   const lines = [
-    "Bonjour,",
-    "Je souhaite commander le produit suivant :",
+    "Bonjour, je souhaite commander ce produit :",
     "",
-    `Produit : ${product.name}`,
+    `Nom : ${product.name}`,
     `Prix : ${product.price}`,
+    `Lien : ${productLink}`,
     `Quantité : ${qty}`
   ];
 

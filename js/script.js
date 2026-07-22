@@ -136,7 +136,7 @@ function createProductCard(product) {
     : "";
 
   // L'étiquette "Fournisseur" n'apparaît que pour les produits publiés avec
-  // source = "fournisseur" (voir le tableau de bord). Les produits "maison"
+  // source = "fournisseur" (voir le tableau de bord). Les produits achetés par la boutique
   // (ou sans champ "source" du tout, comme les produits d'exemple) n'ont
   // aucune étiquette, pour ne pas surcharger l'affichage.
   const supplierHtml = product.source === "fournisseur"
@@ -393,10 +393,51 @@ function renderCategories() {
   });
 }
 
+/** Construit le lien WhatsApp pour une demande de produit introuvable, et le
+ *  garde à jour à chaque saisie. Contrairement aux commandes, ce message ne
+ *  concerne pas un produit du catalogue : c'est une demande libre transmise
+ *  directement à la boutique. */
+function initProductRequestForm() {
+  const nameInput = document.getElementById("request-product-name");
+  const detailsInput = document.getElementById("request-product-details");
+  const sendBtn = document.getElementById("request-product-btn");
+  if (!nameInput || !sendBtn) return;
+
+  function updateRequestLink() {
+    const name = nameInput.value.trim();
+    const details = detailsInput.value.trim();
+    const lines = [
+      "Bonjour, je recherche un produit que je n'ai pas trouvé sur le site :",
+      "",
+      `Produit recherché : ${name || "(non précisé)"}`
+    ];
+    if (details) lines.push(`Détails : ${details}`);
+    sendBtn.href = buildWhatsAppUrl(WHATSAPP_NUMBER, lines.join("\n"));
+  }
+
+  nameInput.addEventListener("input", updateRequestLink);
+  detailsInput.addEventListener("input", updateRequestLink);
+  updateRequestLink();
+
+  // Depuis le message "aucun résultat" : pré-remplit avec le terme cherché
+  // et amène directement au formulaire.
+  const requestLinkFromSearch = document.getElementById("search-empty-request-link");
+  if (requestLinkFromSearch) {
+    requestLinkFromSearch.addEventListener("click", (e) => {
+      e.preventDefault();
+      nameInput.value = document.getElementById("product-search")?.value.trim() || "";
+      updateRequestLink();
+      document.getElementById("product-request-box-anchor").scrollIntoView({ behavior: "smooth", block: "center" });
+      nameInput.focus();
+    });
+  }
+}
+
 renderFilters();
 applyFilters();
 renderCategories();
 initSearchAndAdvancedFilters();
+initProductRequestForm();
 
 /* Le menu mobile et l'année du pied de page sont gérés dans js/menu.js,
    partagé par toutes les pages du site. */

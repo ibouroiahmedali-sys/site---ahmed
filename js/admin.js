@@ -5,7 +5,7 @@
    1. Une barrière nom d'utilisateur + mot de passe (protection basique,
       voir avertissement affiché sur la page et dans le README).
    2. Un formulaire pour préparer un nouveau produit, ou modifier/supprimer
-      un produit déjà publié (maison ou fournisseur).
+      un produit déjà publié (acheté par la boutique ou fournisseur).
    3. Une gestion simple des icônes de catégories.
    4. Un panneau de paramètres du site (numéro WhatsApp, email, frais de
       livraison).

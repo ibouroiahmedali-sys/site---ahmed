@@ -264,7 +264,7 @@ Concrètement :
   comme suffisant pour protéger des informations réellement sensibles.
 
 ### Ce que le tableau de bord permet de faire
-- **Ajouter un produit** (maison ou fournisseur, avec stock facultatif)
+- **Ajouter un produit** (acheté par la boutique ou publié par un fournisseur, avec stock facultatif)
 - **Modifier ou supprimer** un produit déjà publié
 - **Changer les icônes de catégories**
 - **Modifier les paramètres du site** : numéro WhatsApp, email, frais de

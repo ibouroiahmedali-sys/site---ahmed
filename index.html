@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TNTNANNAS Boutique — Objets choisis, faits pour durer</title>
-  <meta name="description" content="TNTNANNAS Boutique : une sélection d'objets artisanaux et durables, livrée à Madagascar et dans l'Union des Comores. Découvrez notre catalogue et commandez facilement via WhatsApp.">
+  <meta name="description" content="TNTNANNAS Boutique : une sélection d'objets utiles et durables, livrée à Madagascar et dans l'Union des Comores. Découvrez notre catalogue et commandez facilement via WhatsApp.">
 
   <!-- Open Graph : améliore l'aperçu du site quand un lien est partagé
        (WhatsApp, Facebook...) et aide le référencement. -->
   <meta property="og:title" content="TNTNANNAS Boutique — Objets choisis, faits pour durer">
-  <meta property="og:description" content="Sélection artisanale livrée à Madagascar et dans l'Union des Comores. Commandez facilement via WhatsApp.">
+  <meta property="og:description" content="Sélection soignée, livrée à Madagascar et dans l'Union des Comores. Commandez facilement via WhatsApp.">
   <meta property="og:image" content="images/logo.png">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#1F3A2E">  <!-- Polices 100% locales (aucune requête externe) : voir css/style.css, section :root -->
@@ -54,7 +54,7 @@
             <path d="M2 14 C 60 4, 120 20, 180 10 S 300 2, 338 12" />
           </svg>
         </h1>
-        <p class="hero-tagline">Objets choisis, faits pour durer. Une sélection artisanale pensée pour votre quotidien, à prix juste.</p>
+        <p class="hero-tagline">Des produits sélectionnés avec soin — par nous, ou par nos fournisseurs partenaires — livrés à Madagascar et aux Comores, à prix juste.</p>
         <div class="hero-actions">
           <a href="#catalogue" class="btn btn-primary">Découvrir les produits →</a>
           <a href="#" data-whatsapp-text="Bonjour TNTNANNAS Boutique, j'aimerais avoir des informations." class="btn btn-whatsapp" target="_blank" rel="noopener">Commander sur WhatsApp</a>
@@ -165,7 +165,7 @@
           </details>
         </div>
         <p class="admin-empty" id="search-empty-message" hidden style="text-align:center; margin-bottom:1.5em;">
-          Aucun produit ne correspond à votre recherche.
+          Aucun produit ne correspond à votre recherche. <a href="#product-request-box-anchor" id="search-empty-request-link">Faire une demande</a> ?
         </p>
 
         <!-- Filtres par catégorie (générés automatiquement en JS à partir des 9 catégories) -->
@@ -176,6 +176,25 @@
         <!-- La grille de produits est générée automatiquement par js/script.js -->
         <div class="product-grid" id="product-grid">
           <!-- Les cartes produits sont injectées ici en JavaScript -->
+        </div>
+
+        <!-- Produit introuvable : la demande part directement sur WhatsApp -->
+        <div class="product-request-box" id="product-request-box-anchor">
+          <p class="product-request-title">Vous ne trouvez pas ce que vous cherchez ?</p>
+          <p class="section-subtitle" style="margin:0 0 1.2em">
+            Décrivez le produit qui vous intéresse, on vous répond directement sur WhatsApp.
+          </p>
+          <div class="form-row">
+            <label for="request-product-name">Produit recherché</label>
+            <input type="text" id="request-product-name" class="form-input" placeholder="Ex : sac à dos en cuir">
+          </div>
+          <div class="form-row">
+            <label for="request-product-details">Détails (couleur, budget, taille…) — facultatif</label>
+            <textarea id="request-product-details" class="form-input" rows="2" placeholder="Toute précision utile"></textarea>
+          </div>
+          <a href="#" id="request-product-btn" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            Envoyer la demande sur WhatsApp
+          </a>
         </div>
       </div>
     </section>

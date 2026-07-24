@@ -190,6 +190,8 @@ function initProductForm() {
     exitEditMode();
   });
 
+  initImagePicker();
+
   form.addEventListener("submit", (e) => {
     e.preventDefault();
 
@@ -233,7 +235,58 @@ function initProductForm() {
     exitEditMode();
     form.reset();
     document.getElementById("pf-supplier-row").hidden = true;
+    document.getElementById("image-picker-preview").hidden = true;
     refreshAdminPanel();
+  });
+}
+
+/** Transforme un nom de fichier en nom "propre" pour le web : minuscules,
+ *  espaces/accents remplacés par des tirets. Ex : "Sac Été 2.JPG" -> "sac-ete-2.jpg" */
+function slugifyFilename(filename) {
+  const dotIndex = filename.lastIndexOf(".");
+  const base = dotIndex > -1 ? filename.slice(0, dotIndex) : filename;
+  const ext = dotIndex > -1 ? filename.slice(dotIndex + 1).toLowerCase() : "jpg";
+  const slug = base
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // retire les accents
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return `${slug || "image"}.${ext}`;
+}
+
+/** Sélecteur de fichier "Choisir une photo depuis mon ordinateur" du
+ *  formulaire produit : affiche un aperçu et pré-remplit le champ "Chemin
+ *  de l'image" avec le nom du fichier, nettoyé pour le web.
+ *
+ *  Important (voir aussi le README) : le navigateur ne peut pas copier ce
+ *  fichier tout seul dans le dossier images/ du projet, pour des raisons de
+ *  sécurité — aucun site ne peut écrire directement sur le disque de son
+ *  visiteur. Il faut donc copier vous-même le fichier choisi dans images/,
+ *  avec exactement le nom indiqué dans l'aide affichée après sélection. */
+function initImagePicker() {
+  const fileInput = document.getElementById("pf-image-file");
+  const pathInput = document.getElementById("pf-image");
+  const preview = document.getElementById("image-picker-preview");
+  const previewImg = document.getElementById("image-picker-preview-img");
+  const helpText = document.getElementById("image-picker-help");
+  if (!fileInput) return;
+
+  fileInput.addEventListener("change", () => {
+    const file = fileInput.files[0];
+    if (!file) return;
+
+    const cleanName = slugifyFilename(file.name);
+    pathInput.value = `images/${cleanName}`;
+
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      previewImg.src = e.target.result;
+      preview.hidden = false;
+      helpText.innerHTML =
+        `Copiez <strong>${file.name}</strong> dans le dossier <code>images/</code> de votre projet, ` +
+        `en le renommant <strong>${cleanName}</strong>.`;
+    };
+    reader.readAsDataURL(file);
   });
 }
 

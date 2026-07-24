@@ -49,15 +49,18 @@
         <span class="hero-badge">📍 Disponible à Madagascar et aux Comores</span>
         <p class="eyebrow">Boutique en ligne</p>
         <h1>
-          TNTNANNAS Boutique
+          TNTNANNAS
           <svg class="signature-underline" viewBox="0 0 340 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M2 14 C 60 4, 120 20, 180 10 S 300 2, 338 12" />
           </svg>
         </h1>
-        <p class="hero-tagline">Des produits sélectionnés avec soin — par nous, ou par nos fournisseurs partenaires — livrés à Madagascar et aux Comores, à prix juste.</p>
+        <p class="hero-tagline">Des produits sélectionnés avec soin auprès de fournisseurs fiables, livrés à Madagascar et aux Comores.</p>
         <div class="hero-actions">
           <a href="#catalogue" class="btn btn-primary">Découvrir les produits →</a>
-          <a href="#" data-whatsapp-text="Bonjour TNTNANNAS Boutique, j'aimerais avoir des informations." class="btn btn-whatsapp" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+          <!-- Lien temporaire : en attendant une vraie page fournisseur dédiée,
+               ce bouton ouvre WhatsApp avec un message pré-rempli. Remplacez
+               href par "fournisseur.html" le jour où cette page existera. -->
+          <a href="#" data-whatsapp-text="Bonjour, je souhaite devenir fournisseur chez TNTNANNAS Boutique. Pouvez-vous me donner plus d'informations ?" class="btn btn-outline" target="_blank" rel="noopener">Devenir fournisseur</a>
         </div>
       </div>
     </section>
@@ -107,25 +110,65 @@
     <section id="pourquoi" class="why">
       <div class="container">
         <p class="eyebrow number center">01</p>
-        <h2 class="center">Pourquoi TNTNANNAS Boutique</h2>
+        <h2 class="center">Pourquoi choisir TNTNANNAS ?</h2>
         <div class="why-grid">
-          <div class="why-card reveal">
-            <span class="why-icon" aria-hidden="true">🎯</span>
-            <p class="why-label">Achat</p>
-            <p class="why-title">Sélection soignée</p>
-            <p class="why-desc">Chaque produit est choisi avec soin pour sa qualité et sa durabilité.</p>
-          </div>
-          <div class="why-card reveal">
-            <span class="why-icon" aria-hidden="true">💳</span>
-            <p class="why-label">Paiement</p>
-            <p class="why-title">Mobile Money ou à la livraison</p>
-            <p class="why-desc">Choisissez le mode de paiement qui vous convient le mieux.</p>
-          </div>
           <div class="why-card reveal">
             <span class="why-icon" aria-hidden="true">🚚</span>
             <p class="why-label">Livraison</p>
-            <p class="why-title">Madagascar & Union des Comores</p>
-            <p class="why-desc">Livraison à Madagascar et aux Comores, ou retrait en main propre à Antananarivo selon votre préférence.</p>
+            <p class="why-title">Livraison rapide</p>
+            <p class="why-desc">Vos commandes acheminées rapidement à Madagascar et dans l'Union des Comores.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">🔒</span>
+            <p class="why-label">Paiement</p>
+            <p class="why-title">Paiement sécurisé</p>
+            <p class="why-desc">Mobile Money ou carte bancaire, confirmé et suivi directement avec vous sur WhatsApp.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">✅</span>
+            <p class="why-label">Qualité</p>
+            <p class="why-title">Fournisseurs vérifiés</p>
+            <p class="why-desc">Chaque partenaire est sélectionné avec soin pour la qualité et la fiabilité de ses produits.</p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">💬</span>
+            <p class="why-label">Support</p>
+            <p class="why-title">Service client disponible</p>
+            <p class="why-desc">Une question, un problème ? Nous vous répondons rapidement sur WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMMENT ÇA FONCTIONNE ============ -->
+    <section id="comment-ca-marche" class="how-it-works">
+      <div class="container">
+        <p class="eyebrow number center">02</p>
+        <h2 class="center">Comment ça fonctionne ?</h2>
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-number">1</span>
+            <span class="step-icon" aria-hidden="true">🔍</span>
+            <p class="step-title">Rechercher un produit</p>
+            <p class="step-desc">Parcourez le catalogue ou utilisez la recherche pour trouver ce qu'il vous faut.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-number">2</span>
+            <span class="step-icon" aria-hidden="true">🛒</span>
+            <p class="step-title">Commander</p>
+            <p class="step-desc">Ajoutez au panier ou commandez directement sur WhatsApp en un clic.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-number">3</span>
+            <span class="step-icon" aria-hidden="true">💳</span>
+            <p class="step-title">Effectuer le paiement</p>
+            <p class="step-desc">Mobile Money ou carte bancaire, confirmé avec vous sur WhatsApp.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-number">4</span>
+            <span class="step-icon" aria-hidden="true">📦</span>
+            <p class="step-title">Recevoir la livraison</p>
+            <p class="step-desc">Votre commande vous est livrée à Madagascar ou aux Comores.</p>
           </div>
         </div>
       </div>
@@ -180,6 +223,7 @@
 
         <!-- Produit introuvable : la demande part directement sur WhatsApp -->
         <div class="product-request-box" id="product-request-box-anchor">
+          <span class="product-request-icon" aria-hidden="true">🔍</span>
           <p class="product-request-title">Vous ne trouvez pas ce que vous cherchez ?</p>
           <p class="section-subtitle" style="margin:0 0 1.2em">
             Décrivez le produit qui vous intéresse, on vous répond directement sur WhatsApp.

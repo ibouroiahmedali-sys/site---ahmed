@@ -104,6 +104,22 @@
               <div class="form-row">
                 <label for="pf-image">Chemin de l'image</label>
                 <input type="text" id="pf-image" class="form-input" placeholder="images/mon-produit.jpg">
+
+                <!-- Sélecteur de fichier : ouvre l'explorateur de l'ordinateur,
+                     affiche un aperçu et pré-remplit le champ ci-dessus.
+                     Le fichier reste sur l'ordinateur : il faudra ensuite le
+                     copier dans le dossier images/ du projet (voir l'aide
+                     affichée après sélection). -->
+                <div class="image-picker">
+                  <label for="pf-image-file" class="btn btn-outline image-picker-btn">
+                    📁 Choisir une photo depuis mon ordinateur
+                  </label>
+                  <input type="file" id="pf-image-file" accept="image/*" hidden>
+                  <div id="image-picker-preview" class="image-picker-preview" hidden>
+                    <img id="image-picker-preview-img" alt="Aperçu de l'image choisie">
+                    <p id="image-picker-help" class="image-picker-help"></p>
+                  </div>
+                </div>
               </div>
               <div class="form-row">
                 <label for="pf-colors">Couleurs (facultatif, séparées par des virgules)</label>

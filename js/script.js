@@ -33,12 +33,12 @@
 const products = [
   {
     id: 1,
-    name: "Sac en toile",
-    category: "Accessoires",
-    price: "45 000 Ar",
-    description: "Sac en toile épaisse, doublure intérieure, anses renforcées.",
+    name: "chaussure blanc",
+    category: "chaussures",
+    price: "160000 ar",
+    description: "chaussure elegante.",
     // Remplacez ce chemin par votre vraie photo quand vous l'aurez, ex : "images/sac-toile.jpg"
-    image: "images/sac-toile.svg",
+    image: "images/chaussure1.png",
     // "colors" et "sizes" sont optionnels : n'ajoutez ce tableau que si le
     // produit existe réellement en plusieurs couleurs/tailles. Le bouton de
     // commande n'affichera le champ que si le tableau est présent et non vide.
@@ -49,46 +49,45 @@ const products = [
   },
   {
     id: 2,
-    name: "Bougie parfumée",
-    category: "Maison",
-    price: "18 000 Ar",
-    description: "Cire végétale, parfum vanille et bois de santal, 40h de combustion.",
-    image: "images/bougie.svg",
-    badge: "Promo"
+    name: "chaussure",
+    category: "chaussures",
+    price: "110000 Ar",
+    description: "chaussure elegante.",
+    image: "images/chaussure2.png",
+    badge: "nouveau"
   },
   {
     id: 3,
-    name: "Carnet artisanal",
-    category: "Accessoires",
-    price: "12 000 Ar",
-    description: "Couverture en cuir végétal, papier recyclé, format A5.",
-    image: "images/carnet.svg",
-    badge: "Meilleure vente"
+    name: "Chaussure",
+    category: "chaussures",
+    price: "120000 Ar",
+    description: "Chaussure elegante.",
+    image: "images/chaussure3.png",
+    badge: "nouveau"
   },
   {
     id: 4,
-    name: "Écharpe en coton",
-    category: "Accessoires",
-    price: "32 000 Ar",
-    description: "Coton tissé main, teinture naturelle, unisexe.",
-    image: "images/echarpe.svg",
-    colors: ["Beige", "Gris anthracite", "Bordeaux"]
+    name: "chaussure",
+    category: "chaussures",
+    price: "109000 Ar",
+    description: "chaussures en bonne etat.",
+    image: "images/chaussures4.png",
   },
   {
     id: 5,
-    name: "Tasse en céramique",
-    category: "Maison",
-    price: "15 000 Ar",
-    description: "Pièce unique tournée à la main, finition émaillée mate.",
-    image: "images/tasse.svg"
+    name: "chaussure",
+    category: "chaussures",
+    price: "100000 Ar",
+    description: "chaussure bonne.",
+    image: "images/chaussures5.png"
   },
   {
     id: 6,
-    name: "Huile essentielle",
-    category: "Beauté",
-    price: "22 000 Ar",
-    description: "Extraction pure, flacon 10ml, plusieurs parfums disponibles.",
-    image: "images/huile.svg"
+    name: "chaussure",
+    category: "chaussures",
+    price: "99000 Ar",
+    description: "belle chaussure.",
+    image: "images/chaussures6.png"
   }
 ];
 

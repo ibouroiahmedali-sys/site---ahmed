@@ -33,49 +33,62 @@
 const products = [
   {
     id: 1,
-    name: "chaussure blanche",
-    category: "chaussure",
-    description: "chaussure blanche confortable et elegante.",
+    name: "Sac en toile",
+    category: "Accessoires",
+    price: "45 000 Ar",
+    description: "Sac en toile épaisse, doublure intérieure, anses renforcées.",
     // Remplacez ce chemin par votre vraie photo quand vous l'aurez, ex : "images/sac-toile.jpg"
-    image: "image-produit/chaussure-blanc1.png",
+    image: "images/sac-toile.svg",
+    // "colors" et "sizes" sont optionnels : n'ajoutez ce tableau que si le
+    // produit existe réellement en plusieurs couleurs/tailles. Le bouton de
+    // commande n'affichera le champ que si le tableau est présent et non vide.
+    colors: ["Naturel", "Kaki", "Noir"],
+    // "badge" est optionnel : "Nouveau", "Promo" ou "Meilleure vente".
+    // Retirez cette ligne pour qu'aucun badge ne s'affiche sur la carte.
     badge: "Nouveau"
   },
   {
-    id: 6,
-    name: "chaussure blanche",
-    category: "chaussure",
-    description: "chaussure confortable.",
-    image: "image-produit/chaussure-blanc2.png",
-    badge: "nouveau"
-  },
-  {
-    id: 5,
-    name: "chaussure noire",
-    category: "chaussure",
-    description: "chaussure noire elegante.",
-    image: "image-produit/chaussure-noire12.png",
-    badge: "nouveau"
-  },
-  {
-    id: 4,
-    name: "chaussure noire",
-    category: "chaussure",
-    description: "belle chaussure noire.",
-    image: "image-produit/chaussure-nike9.png",
+    id: 2,
+    name: "Bougie parfumée",
+    category: "Maison",
+    price: "18 000 Ar",
+    description: "Cire végétale, parfum vanille et bois de santal, 40h de combustion.",
+    image: "images/bougie.svg",
+    badge: "Promo"
   },
   {
     id: 3,
-    name: "chaussure rouge",
-    category: "chaussure",
-    description: "chaussure rouge elegante.",
-    image: "image-produit/chaussure-rouge14.png"
+    name: "Carnet artisanal",
+    category: "Accessoires",
+    price: "12 000 Ar",
+    description: "Couverture en cuir végétal, papier recyclé, format A5.",
+    image: "images/carnet.svg",
+    badge: "Meilleure vente"
   },
   {
-    id: 2,
-    name: "chaussure nike",
-    category: "chaussure",
-    description: "chaussure nike elegante.",
-    image: "image-produit/chaussure-nike-blanc10.png"
+    id: 4,
+    name: "Écharpe en coton",
+    category: "Accessoires",
+    price: "32 000 Ar",
+    description: "Coton tissé main, teinture naturelle, unisexe.",
+    image: "images/echarpe.svg",
+    colors: ["Beige", "Gris anthracite", "Bordeaux"]
+  },
+  {
+    id: 5,
+    name: "Tasse en céramique",
+    category: "Maison",
+    price: "15 000 Ar",
+    description: "Pièce unique tournée à la main, finition émaillée mate.",
+    image: "images/tasse.svg"
+  },
+  {
+    id: 6,
+    name: "Huile essentielle",
+    category: "Beauté",
+    price: "22 000 Ar",
+    description: "Extraction pure, flacon 10ml, plusieurs parfums disponibles.",
+    image: "images/huile.svg"
   }
 ];
 

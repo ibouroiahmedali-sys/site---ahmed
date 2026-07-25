@@ -1,5 +1,4 @@
-/* ==========================================================================
-   AINA / TNTNANNAS BOUTIQUE — cart.js
+/* ==========================================================================/ TNTNANNAS BOUTIQUE — cart.js
    ==========================================================================
    Panier simple, stocké dans le navigateur (localStorage).
    Aucun serveur, aucun paiement réel : c'est une démonstration fonctionnelle
